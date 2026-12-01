@@ -72,7 +72,7 @@ The visualizations use illustrative synthetic data.
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/ml-data-preparation.git
+git clone https://github.com/AnjumeeJeba/ml-data-preparation.git
 cd ml-data-preparation
 pip install -r requirements.txt
 ```
